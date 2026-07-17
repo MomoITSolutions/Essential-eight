@@ -1,0 +1,24 @@
+{
+  "name": "essential-eight-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ACSC Essential Eight learning + Microsoft 365 tenancy assessment console",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^3.20.0",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
